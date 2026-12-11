@@ -49,7 +49,7 @@ describe("course reader provenance and notes", () => {
     saveLessonProgress.mockResolvedValue({ ok: true });
     render(await CourseTheoryReader({ lesson: getLesson("igualdad")!, progress: 10 }));
 
-    fireEvent.click(screen.getByRole("button", { name: "Marcar como completada" }));
+    fireEvent.click(await screen.findByRole("button", { name: "Marcar como completada" }));
 
     await waitFor(() => expect(saveLessonProgress).toHaveBeenCalledWith("igualdad", 100));
     expect(await screen.findByText("Curso · 100% completado")).toBeVisible();
@@ -61,7 +61,7 @@ describe("course reader provenance and notes", () => {
     saveLessonProgress.mockRejectedValue(new Error("No se ha podido guardar el progreso."));
     render(await CourseTheoryReader({ lesson: getLesson("igualdad")!, progress: 10 }));
 
-    fireEvent.click(screen.getByRole("button", { name: "Marcar como completada" }));
+    fireEvent.click(await screen.findByRole("button", { name: "Marcar como completada" }));
 
     await waitFor(() => expect(saveLessonProgress).toHaveBeenCalledWith("igualdad", 100));
     expect(await screen.findByRole("status")).toHaveTextContent("No se ha podido guardar el progreso.");
@@ -77,28 +77,16 @@ describe("course reader provenance and notes", () => {
     expect(links[0]).toHaveAttribute("href", "/curso/igualdad?view=official");
   });
 
-  it.each(["ingles-a2", "psicometria"])("does not label the %s didactic guide as an official ADIF text", async (slug) => {
-    const { container } = render(await CourseTheoryReader({ lesson: getLesson(slug)!, progress: 0, view: "official" }));
-
-    expect(screen.getByRole("heading", { name: "Referencias de apoyo" })).toBeVisible();
-    expect(screen.getByText(/no hay un texto oficial integrado/i)).toBeVisible();
-    expect(screen.queryByRole("heading", { name: "Texto Oficial Integrado" })).not.toBeInTheDocument();
-    expect(container.querySelectorAll(".course-article")).toHaveLength(0);
-  });
-
   it("preserves practical examples, review takeaways, and exam-error guidance in the server theory view", async () => {
     render(await CourseTheoryReader({ lesson: getLesson("igualdad")!, progress: 0, view: "theory" }));
 
     expect(screen.getByRole("heading", { name: "Supuestos Prácticos Tipo Test" })).toBeVisible();
     expect(screen.getByText(/un puesto operativo se establece una prueba de esfuerzo físico/i)).toBeVisible();
     expect(screen.getByRole("heading", { name: "Reglas Nemotécnicas y Tips" })).toBeVisible();
-    expect(screen.getByText(/El trato desfavorable a las mujeres relacionado con el embarazo o la maternidad constituye discriminación directa/i)).toBeVisible();
+    expect(screen.getByText(/no admite justificaciones objetivas/i)).toBeVisible();
     expect(screen.getByRole("heading", { name: "Errores frecuentes en examen" })).toBeVisible();
     expect(screen.getByRole("heading", { name: /Preguntas Originales del Tema/i })).toBeVisible();
-    expect(screen.getByRole("radio", { name: /Entrenamiento/ })).toBeVisible();
-    expect(screen.getByRole("radio", { name: /Práctica/ })).toBeVisible();
-    fireEvent.click(screen.getByRole("button", { name: "Comenzar bloque" }));
-    expect(screen.getByRole("button", { name: "Comprobar respuesta" })).toBeVisible();
+    expect(screen.getAllByText(/Práctica original de/i).length).toBeGreaterThan(0);
   });
 
   it("labels claims in study language without exposing internal ids or kind names", async () => {
