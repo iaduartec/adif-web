@@ -193,12 +193,20 @@ describe("original psychometric practice", () => {
     expect(() => selectPsychometricQuestions(questions, "not-a-mode")).toThrow();
   });
 
-  it("renders interactive training and block-practice controls", () => {
+  it("renders interactive training and block-practice controls", async () => {
     const questions = listOriginalPracticeQuestions({ domain: "psychometric", status: "reviewed" })
       .map((question) => toPublicPracticeQuestion(question))
       .filter((question) => question !== null);
     expect(questions.length).toBeGreaterThanOrEqual(18);
 
+    vi.stubGlobal("fetch", vi.fn(async (input: RequestInfo | URL, init?: RequestInit) => {
+      const url = String(input);
+      if (url.startsWith("/api/practice-sessions/active")) return { ok: true, status: 200, json: async () => ({ sessions: [] }) };
+      if (url === "/api/practice-sessions" && init?.method === "POST") return { ok: true, status: 201, json: async () => ({ sessionId: "session-test", version: 1 }) };
+      if (url.endsWith("/answers")) return { ok: true, status: 200, json: async () => ({ saved: true, version: 2 }) };
+      if (url.endsWith("/submit")) return { ok: true, status: 200, json: async () => ({ scoreCorrect: 1, scoreTotal: questions.length, results: {} }) };
+      return { ok: true, status: 200, json: async () => ({}) };
+    }));
     render(createElement(PsychometricPractice, { questions }));
     expect(screen.getByRole("radio", { name: /Entrenamiento/ })).toBeVisible();
     expect(screen.getByRole("radio", { name: /Práctica/ })).toBeVisible();
@@ -206,8 +214,7 @@ describe("original psychometric practice", () => {
     expect(screen.getByRole("spinbutton", { name: "Cantidad de preguntas" })).toBeVisible();
     fireEvent.click(screen.getByRole("radio", { name: /Práctica/ }));
     fireEvent.click(screen.getByRole("button", { name: "Comenzar bloque" }));
-    expect(screen.getByText(questions[0]!.prompt)).toBeVisible();
-    expect(screen.getByText(questions[0]!.prompt)).toBeVisible();
+    expect(await screen.findByText(questions[0]!.prompt)).toBeVisible();
   });
 
   it("exposes only sanitized original records from the page", async () => {

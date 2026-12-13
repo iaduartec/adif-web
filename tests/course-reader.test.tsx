@@ -98,7 +98,7 @@ describe("course reader provenance and notes", () => {
     expect(screen.getByRole("radio", { name: /Entrenamiento/ })).toBeVisible();
     expect(screen.getByRole("radio", { name: /Práctica/ })).toBeVisible();
     fireEvent.click(screen.getByRole("button", { name: "Comenzar bloque" }));
-    expect(screen.getByRole("button", { name: "Comprobar respuesta" })).toBeVisible();
+    expect(await screen.findByRole("button", { name: "Comprobar respuesta" })).toBeVisible();
   });
 
   it("labels claims in study language without exposing internal ids or kind names", async () => {

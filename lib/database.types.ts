@@ -195,6 +195,129 @@ export type Database = {
         };
         Relationships: [];
       };
+      practice_sessions: {
+        Row: {
+          client_event_id: string;
+          completed_at: string | null;
+          created_at: string;
+          domain: string;
+          id: string;
+          mode: "training" | "practice";
+          question_count: number;
+          question_ids: string[];
+          started_at: string;
+          status: "CREATED" | "IN_PROGRESS" | "SUBMITTED" | "COMPLETED" | "ABANDONED";
+          submission_result: Json | null;
+          topic_id: string | null;
+          total_elapsed_ms: number | null;
+          updated_at: string;
+          user_id: string;
+          version: number;
+        };
+        Insert: {
+          client_event_id: string;
+          completed_at?: string | null;
+          created_at?: string;
+          domain: string;
+          id?: string;
+          mode: "training" | "practice";
+          question_count: number;
+          question_ids: string[];
+          started_at?: string;
+          status?: "CREATED" | "IN_PROGRESS" | "SUBMITTED" | "COMPLETED" | "ABANDONED";
+          submission_result?: Json | null;
+          topic_id?: string | null;
+          total_elapsed_ms?: number | null;
+          updated_at?: string;
+          user_id: string;
+          version?: number;
+        };
+        Update: {
+          client_event_id?: string;
+          completed_at?: string | null;
+          created_at?: string;
+          domain?: string;
+          id?: string;
+          mode?: "training" | "practice";
+          question_count?: number;
+          question_ids?: string[];
+          started_at?: string;
+          status?: "CREATED" | "IN_PROGRESS" | "SUBMITTED" | "COMPLETED" | "ABANDONED";
+          submission_result?: Json | null;
+          topic_id?: string | null;
+          total_elapsed_ms?: number | null;
+          updated_at?: string;
+          user_id?: string;
+          version?: number;
+        };
+        Relationships: [];
+      };
+      practice_session_answers: {
+        Row: {
+          client_event_id: string;
+          created_at: string;
+          elapsed_ms: number | null;
+          id: string;
+          question_id: string;
+          selected_answer: "A" | "B" | "C" | "D";
+          session_id: string;
+          updated_at: string;
+          user_id: string;
+        };
+        Insert: {
+          client_event_id: string;
+          created_at?: string;
+          elapsed_ms?: number | null;
+          id?: string;
+          question_id: string;
+          selected_answer: "A" | "B" | "C" | "D";
+          session_id: string;
+          updated_at?: string;
+          user_id: string;
+        };
+        Update: {
+          client_event_id?: string;
+          created_at?: string;
+          elapsed_ms?: number | null;
+          id?: string;
+          question_id?: string;
+          selected_answer?: "A" | "B" | "C" | "D";
+          session_id?: string;
+          updated_at?: string;
+          user_id?: string;
+        };
+        Relationships: [];
+      };
+      practice_session_events: {
+        Row: {
+          client_event_id: string;
+          created_at: string;
+          id: string;
+          operation: string;
+          payload_fingerprint: string;
+          result: Json | null;
+          user_id: string;
+        };
+        Insert: {
+          client_event_id: string;
+          created_at?: string;
+          id?: string;
+          operation: string;
+          payload_fingerprint: string;
+          result?: Json | null;
+          user_id: string;
+        };
+        Update: {
+          client_event_id?: string;
+          created_at?: string;
+          id?: string;
+          operation?: string;
+          payload_fingerprint?: string;
+          result?: Json | null;
+          user_id?: string;
+        };
+        Relationships: [];
+      };
       question_attempts: {
         Row: {
           client_event_id: string | null;
@@ -386,6 +509,24 @@ export type Database = {
     };
     Views: Record<string, never>;
     Functions: {
+      abandon_practice_session: {
+        Args: { p_client_event_id: string; p_session_id: string };
+        Returns: Json;
+      };
+      create_practice_session: {
+        Args: {
+          p_client_event_id: string;
+          p_domain: string;
+          p_mode: string;
+          p_question_ids: string[];
+          p_topic_id: string | null;
+        };
+        Returns: Json;
+      };
+      get_practice_session: {
+        Args: { p_session_id: string };
+        Returns: Json;
+      };
       record_daily_plan_action: {
         Args: {
           p_action: string;
@@ -405,6 +546,17 @@ export type Database = {
         };
         Returns: Json;
       };
+      save_practice_answer: {
+        Args: {
+          p_client_event_id: string;
+          p_elapsed_ms: number;
+          p_expected_version: number;
+          p_question_id: string;
+          p_selected_answer: string;
+          p_session_id: string;
+        };
+        Returns: Json;
+      };
       record_recall_review: {
         Args: {
           p_client_event_id: string;
@@ -420,6 +572,10 @@ export type Database = {
           p_elapsed_ms: number;
           p_simulation_id: string;
         };
+        Returns: Json;
+      };
+      submit_practice_session: {
+        Args: { p_client_event_id: string; p_session_id: string };
         Returns: Json;
       };
     };
