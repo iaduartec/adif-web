@@ -58,7 +58,7 @@ export function createOriginalPracticeRepository(input: OriginalPracticeReposito
     if (filter.domain && question.domain !== filter.domain) return false;
     if (filter.status && question.status !== filter.status) return false;
     if (filter.ids && !new Set(filter.ids).has(question.id)) return false;
-    if (filter.topicId && !question.topicId.toLocaleLowerCase().includes(filter.topicId.trim().toLocaleLowerCase())) {
+    if (filter.topicId && question.topicId.toLocaleLowerCase() !== filter.topicId.trim().toLocaleLowerCase()) {
       return false;
     }
     if (filter.topic && !question.topic.toLocaleLowerCase().includes(filter.topic.trim().toLocaleLowerCase())) {

@@ -64,3 +64,21 @@ it("does not describe all preventive principles as a strict legal hierarchy", ()
   const claim = lessonTheories["prevencion-riesgos-laborales"].concepts.find((item) => item.id === "prl-concept-2")?.claims[0];
   expect(claim?.text).not.toMatch(/orden jerárquico establecido por ley/i);
 });
+
+it("uses the narrow BOE locator for existing chapter I questions", async () => {
+  const { getOriginalPracticeQuestion } = await import("../lib/content/original-practice-repository");
+  const expected: Record<string, string> = {
+    "orig-gen-prl-c1-005": "Artículo 3.1",
+    "orig-gen-prl-c1-006": "Artículo 3.2",
+    "orig-gen-prl-c1-007": "Artículo 4, ordinales 2.º y 3.º",
+    "orig-gen-prl-c1-008": "Artículo 4, ordinal 7.º",
+  };
+  for (const [id, locator] of Object.entries(expected)) expect(getOriginalPracticeQuestion(id)?.sourceLocator).toBe(locator);
+});
+
+it("does not include chapter III questions when selecting the chapter I topic ID", async () => {
+  const { listOriginalPracticeQuestions } = await import("../lib/content/original-practice-repository");
+  const questions = listOriginalPracticeQuestions({ domain: "general-knowledge", topicId: "prl-capitulo-i", status: "reviewed" });
+  expect(questions.length).toBeGreaterThan(0);
+  expect(questions.every((question) => question.topicId === "prl-capitulo-i")).toBe(true);
+});

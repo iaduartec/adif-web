@@ -16,6 +16,16 @@ export const prevencionRiesgosLaboralesSummary: LessonSummary = {
   ],
   sections: [
     {
+      title: "Artículos 14–21: recuperación activa",
+      points: [
+        "Sin mirar: ¿qué derecho y deber establece el artículo 14, y quién asume el coste preventivo?",
+        "Sin mirar: ¿cuáles son los principios del artículo 15 y cómo se relacionan el plan, la evaluación y la planificación del artículo 16?",
+        "Sin mirar: ¿cuándo proporciona el empresario equipos de protección individual según el artículo 17?",
+        "Sin mirar: en los artículos 18 a 21, distingue información a representantes e individual, formación, emergencias y paralización por riesgo grave e inminente.",
+        "Comprueba tus respuestas con las explicaciones y localizadores BOE de cada concepto; una lectura no demuestra retención.",
+      ],
+    },
+    {
       title: "Exposición de motivos: mapa de los ocho apartados",
       points: [
         "Apartados 1 y 2: fundamentos constitucionales, europeos e internacionales; necesidad de superar dispersión y actualizar la normativa.",

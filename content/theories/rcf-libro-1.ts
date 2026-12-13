@@ -190,6 +190,20 @@ export const rcfLibro1Theory: TheorySection = {
           text: "La marcha de maniobras impone al maquinista avanzar con prudencia, sin exceder la velocidad de 30 km/h si la locomotora va tirando del tren, o de 20 km/h si va empujándolo, de forma que pueda detener el tren ante cualquier obstáculo o señal de parada.",
           kind: "normative",
           legalBasis: ["rd664-2015-1-5-1-4"]
+        },
+        {
+          id: "rcf-c4-2",
+          text: "En marcha de maniobras, la velocidad máxima aplicable depende de la posición de la locomotora respecto del tren: 30 km/h cuando tira y 20 km/h cuando empuja. Esta diferencia existe porque empujar reduce la visibilidad y la capacidad de reacción.",
+          kind: "didactic",
+          legalBasis: [],
+          review: { status: "needs_review", confidence: { level: "medium", reason: "Redacción didáctica basada en el artículo 1.5.1.4 del RCF; revisión independiente pendiente." } }
+        },
+        {
+          id: "rcf-c4-3",
+          text: "La marcha de maniobras no autoriza a superar la señal de parada ni a ocupar una vía principal sin la correspondiente autorización, aunque la velocidad sea baja. El límite de velocidad es una condición necesaria, no suficiente, para la seguridad de la maniobra.",
+          kind: "interpretative",
+          legalBasis: ["rd664-2015-1-5-1-4"],
+          review: { status: "needs_review", confidence: { level: "medium", reason: "Interpretación del artículo 1.5.1.4 del RCF; revisión independiente pendiente." } }
         }
       ],
     },
@@ -202,6 +216,20 @@ export const rcfLibro1Theory: TheorySection = {
           text: "La marcha a la vista impone al maquinista avanzar con la precaución que requiera el caso, regulando la velocidad conforme a la longitud de vía que visualiza, de forma que pueda detener el tren ante cualquier obstáculo o señal de parada.",
           kind: "normative",
           legalBasis: ["rd664-2015-1-5-1-4"]
+        },
+        {
+          id: "rcf-c5-2",
+          text: "En marcha a la vista no existe un límite numérico fijo de velocidad: el maquinista debe adaptar la velocidad a la distancia visible y a las condiciones de la vía. Si la visibilidad se reduce, la velocidad debe reducirse en la misma proporción.",
+          kind: "interpretative",
+          legalBasis: ["rd664-2015-1-5-1-4"],
+          review: { status: "needs_review", confidence: { level: "medium", reason: "Interpretación del artículo 1.5.1.4 del RCF; revisión independiente pendiente." } }
+        },
+        {
+          id: "rcf-c5-3",
+          text: "Confusión frecuente: marcha de maniobras tiene límites numéricos (30/20 km/h) y se aplica a maniobras; marcha a la vista no tiene límite numérico fijo y se aplica cuando no se dispone de señalización o autorización suficiente. No deben intercambiarse en el examen.",
+          kind: "didactic",
+          legalBasis: [],
+          review: { status: "needs_review", confidence: { level: "medium", reason: "Redacción didáctica basada en el artículo 1.5.1.4 del RCF; revisión independiente pendiente." } }
         }
       ],
     },
@@ -378,6 +406,19 @@ export const rcfLibro1Theory: TheorySection = {
           legalBasis: ["rd664-2015-1-4-1"]
         }
       ]
+    },
+    {
+      id: "rcf-ex-marcha",
+      situation: "Una maniobra de clasificación se realiza en una vía de apartado con la locomotora empujando un grupo de vagones. El maquinista debe detenerse ante una señal de parada.",
+      application: [
+        {
+          id: "rcf-ex-marcha-app-1",
+          text: "Al ir empujando, la velocidad máxima es 20 km/h y el maquinista debe conducir con prudencia, de forma que pueda detener el tren ante cualquier obstáculo o señal de parada. No basta con respetar el límite numérico: debe detenerse efectivamente ante la señal.",
+          kind: "example",
+          legalBasis: ["rd664-2015-1-5-1-4"],
+          review: { status: "needs_review", confidence: { level: "medium", reason: "Ejemplo basado en el artículo 1.5.1.4 del RCF; revisión independiente pendiente." } }
+        }
+      ]
     }
   ],
 
@@ -405,6 +446,13 @@ export const rcfLibro1Theory: TheorySection = {
       text: "El telefonema se identifica mediante un número secuencial, la hora de transmisión y la identificación del emisor, y queda registrada; su estructura concreta la definen los AI y las EF en sus SGS.",
       kind: "interpretative",
       legalBasis: ["rd664-2015-1-1-1-3", "rd664-2015-1-4-1"]
+    },
+    {
+      id: "rcf-takeaway-marcha",
+      text: "Marcha de maniobras: límites numéricos fijos (30 km/h tirando, 20 km/h empujando) y detención ante obstáculo. Marcha a la vista: sin límite numérico fijo, velocidad adaptada a la distancia visible. Confundirlas es un error típico de examen.",
+      kind: "didactic",
+      legalBasis: [],
+      review: { status: "needs_review", confidence: { level: "medium", reason: "Redacción didáctica basada en el artículo 1.5.1.4 del RCF; revisión independiente pendiente." } }
     }
   ]
 };

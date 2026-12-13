@@ -9,29 +9,29 @@ Fuente de contraste: [Ley 31/1995, BOE consolidado](https://www.boe.es/buscar/ac
 | Art. 2.1–2 | Objeto y mínimo | Teoría, tarjeta y práctica original | Parcial; mismo límite |
 | Art. 3.1–3; 3.4 suprimido | Ámbito y exclusiones | Teoría, tarjeta y práctica original | Parcial; precisar localizadores de preguntas existentes |
 | Art. 4.1–8 | Definiciones | Teoría, tarjeta y práctica original | Parcial; precisar localizadores de preguntas existentes |
-| 14 | Protección eficaz | Teoría parcial; faltan seguimiento, no exoneración y requisitos | Parcial; sin revisión integral |
-| 15 | Principios | Teoría y resumen parciales | Parcial; sin revisión integral |
-| 16 | Plan y evaluación | Teoría parcial; falta análisis completo de apartados y actualización | Parcial; revisar atribución de probabilidad/gravedad |
-| 17 | Equipos y EPI | No se localizó desarrollo suficiente | Falta práctica y cotejo completo |
-| 18 | Información, consulta y participación | Corregido canal general y comunicación directa de riesgos específicos | Parcial; jurista validó corrección; faltan medidas de emergencia y consulta |
-| 19 | Formación | Resumen parcial | Parcial; faltan condiciones y supuestos |
-| 20 | Emergencias | Resumen parcial | Parcial; faltan contexto y coordinación |
-| 21 | Riesgo grave e inminente | Corregido «en caso necesario»; práctica anterior | Parcial; jurista validó corrección; faltan deberes, comunicación y garantías |
-| 22 | Vigilancia de salud | Teoría/práctica parciales | Falta privacidad, proporcionalidad y límites de acceso |
-| 23 | Documentación | Teoría/práctica parciales | Precisar documentación de salud y demás obligaciones |
-| 24 | Coordinación | Teoría/práctica parciales | Faltan supuestos y obligaciones por sujeto |
-| 25 | Especial sensibilidad | Sin desarrollo suficiente detectado | Falta teoría y práctica |
-| 26 | Maternidad | Sin desarrollo suficiente detectado | Falta secuencia y práctica |
-| 27 | Menores | Sin desarrollo suficiente detectado | Falta teoría y práctica |
-| 28 | Temporalidad y ETT | Sin desarrollo suficiente detectado | Falta teoría y práctica |
-| 29 | Obligaciones del trabajador | Teoría/práctica parciales | Faltan conductas y responsabilidad |
-| 33 | Consulta | Sin desarrollo suficiente detectado | Falta teoría y práctica |
-| 34 | Participación | Sin desarrollo suficiente detectado | Falta teoría y práctica |
-| 35 | Delegados | Teoría/práctica básicas | Faltan reglas de designación y escala |
-| 36 | Facultades y competencias | Sin desarrollo suficiente detectado | Falta teoría y práctica |
-| 37 | Garantías y sigilo | Sin desarrollo suficiente detectado | Falta teoría y práctica |
-| 38 | Comité | Teoría/práctica básicas | Faltan composición y funcionamiento |
-| 39 | Competencias comité | Sin desarrollo suficiente detectado | Falta teoría y práctica |
-| 40 | Inspección | Sin desarrollo suficiente detectado | Falta teoría y práctica |
+| 14 | Protección eficaz | Teoría ampliada por apartados 1, 2, 4 y 5; pregunta original sobre coste | Parcial; revisión cruzada y resto de objetivos pendientes |
+| 15 | Principios | Teoría ampliada por apartados y recuperación | Parcial; preguntas y revisión integral pendientes |
+| 16 | Plan y evaluación | Teoría ampliada por apartados y recuperación | Parcial; pregunta y revisión integral pendientes |
+| 17 | Equipos y EPI | Teoría 17.1–2 y pregunta original sobre EPI | Parcial; revisión integral y práctica adicional pendientes |
+| 18 | Información, consulta y participación | Teoría 18.1–2 y pregunta original sobre comunicación | Parcial; revisión y práctica adicional pendientes |
+| 19 | Formación | Teoría 19.1–2 ampliada y recuperación | Parcial; preguntas y revisión integral pendientes |
+| 20 | Emergencias | Teoría por párrafos ampliada y recuperación | Parcial; preguntas y revisión integral pendientes |
+| 21 | Riesgo grave e inminente | Teoría 21.1–4 y pregunta original sobre paralización colectiva | Parcial; revisión y práctica adicional pendientes |
+| 22 | Vigilancia de salud | Teoría añadida por apartados con citas BOE; recuperación y práctica insuficientes | Parcial; revisión independiente y práctica pendientes |
+| 23 | Documentación | Teoría añadida por apartados con citas BOE; recuperación y práctica insuficientes | Parcial; revisión independiente y práctica pendientes |
+| 24 | Coordinación | Teoría añadida por apartados con citas BOE; recuperación y práctica insuficientes | Parcial; revisión independiente y práctica pendientes |
+| 25 | Especial sensibilidad | Teoría añadida por apartados con citas BOE; recuperación y práctica insuficientes | Parcial; revisión independiente y práctica pendientes |
+| 26 | Maternidad | Teoría añadida por apartados con citas BOE; recuperación y práctica insuficientes | Parcial; revisión independiente y práctica pendientes |
+| 27 | Menores | Teoría añadida por apartados con citas BOE; recuperación y práctica insuficientes | Parcial; revisión independiente y práctica pendientes |
+| 28 | Temporalidad y ETT | Teoría añadida por apartados con citas BOE; recuperación y práctica insuficientes | Parcial; revisión independiente y práctica pendientes |
+| 29 | Obligaciones del trabajador | Teoría añadida por apartados con citas BOE; recuperación y práctica insuficientes | Parcial; revisión independiente y práctica pendientes |
+| 33 | Consulta | Teoría añadida por apartados con citas BOE; recuperación y práctica insuficientes | Parcial; revisión independiente y práctica pendientes |
+| 34 | Participación | Teoría añadida por apartados con citas BOE; recuperación y práctica insuficientes | Parcial; revisión independiente y práctica pendientes |
+| 35 | Delegados | Teoría añadida por apartados con citas BOE; recuperación y práctica insuficientes | Parcial; revisión independiente y práctica pendientes |
+| 36 | Facultades y competencias | Teoría añadida por apartados con citas BOE; recuperación y práctica insuficientes | Parcial; revisión independiente y práctica pendientes |
+| 37 | Garantías y sigilo | Teoría añadida por apartados con citas BOE; recuperación y práctica insuficientes | Parcial; revisión independiente y práctica pendientes |
+| 38 | Comité | Teoría añadida por apartados con citas BOE; recuperación y práctica insuficientes | Parcial; revisión independiente y práctica pendientes |
+| 39 | Competencias comité | Teoría añadida por apartados con citas BOE; recuperación y práctica insuficientes | Parcial; revisión independiente y práctica pendientes |
+| 40 | Inspección | Teoría añadida por apartados con citas BOE; recuperación y práctica insuficientes | Parcial; revisión independiente y práctica pendientes |
 
 Las filas por artículo no sustituyen la desagregación por todos sus apartados y letras: queda pendiente, al igual que la revisión adversarial integral y la conformidad de los cuatro perfiles. No marcar la materia como COMPLETE.

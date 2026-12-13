@@ -422,6 +422,47 @@ export type Database = {
         };
         Returns: Json;
       };
+      create_practice_session: {
+        Args: {
+          p_client_event_id: string;
+          p_domain: string;
+          p_mode: string;
+          p_question_ids: string[];
+          p_topic_id: string | null;
+        };
+        Returns: Json;
+      };
+      get_practice_session: {
+        Args: {
+          p_session_id: string;
+        };
+        Returns: Json;
+      };
+      save_practice_answer: {
+        Args: {
+          p_client_event_id: string;
+          p_elapsed_ms: number;
+          p_expected_version: number;
+          p_question_id: string;
+          p_selected_answer: string;
+          p_session_id: string;
+        };
+        Returns: Json;
+      };
+      submit_practice_session: {
+        Args: {
+          p_client_event_id: string;
+          p_session_id: string;
+        };
+        Returns: Json;
+      };
+      abandon_practice_session: {
+        Args: {
+          p_client_event_id: string;
+          p_session_id: string;
+        };
+        Returns: Json;
+      };
     };
     Enums: Record<string, never>;
     CompositeTypes: Record<string, never>;
