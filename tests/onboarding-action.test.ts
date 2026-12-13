@@ -100,12 +100,12 @@ describe("saveOnboarding", () => {
     formData.set("weekly_target_minutes", "180");
     formData.append("preferred_days", "1");
     formData.set("session_minutes", "30");
-    formData.set("exam_date", "2026-12-01");
+    formData.set("exam_date", "2027-06-01");
 
     const result = await saveOnboarding("/curso", initialOnboardingFormState, formData);
 
     expect(result.errors.form).toMatch(/cargar/i);
-    expect(result.values).toMatchObject({ weeklyTargetMinutes: "180", preferredDays: ["1"], examDate: "2026-12-01" });
+    expect(result.values).toMatchObject({ weeklyTargetMinutes: "180", preferredDays: ["1"], examDate: "2027-06-01" });
     expect(upsert).not.toHaveBeenCalled();
   });
 

@@ -17,4 +17,13 @@ approval_mode = "approve"
 
 [mcp_servers.project-bridge.tools.project_status]
 approval_mode = "approve"
+
+[mcp_servers.project-bridge.tools.recent_changes]
+approval_mode = "approve"
+
+[mcp_servers.project-bridge.tools.get_decisions]
+approval_mode = "approve"
+
+[mcp_servers.project-bridge.tools.active_tasks]
+approval_mode = "approve"
 # <<< project-bridge <<<
